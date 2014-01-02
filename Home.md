@@ -1,6 +1,6 @@
 # Runtime
 
-[How to install][quick-start]
+[How to install](wiki/quick-start)
 ![screenshot](https://github.com/TomHetmer/Runtime/wiki/images/screen1.png)
 
 ## Features
