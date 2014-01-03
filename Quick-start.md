@@ -4,6 +4,8 @@
  * older PHP will work with https://github.com/ircmaxell/password_compat
 * MySQL
 * Web server
+* most features currently require a Linux machine (ping, traceroute)
+ * basic features work on Windows
 
 ## Installation on Apache
 1. Have some *AMPP installation ready (I used AMPPS on Windows)
