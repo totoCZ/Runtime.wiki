@@ -1,6 +1,15 @@
 ## Requirements
 * PHP 5
+* with gettext extension
 * MySQL
 * web server
 
 ## Installation on Apache
+1. Have some *AMPP installation ready (I used AMPPS on Windows)
+2. Set up database with INSTALL.sql
+3. Modify db.php to have your server and user details.
+4. Enable php_gettext if not already enabled.
+5. Set timezone in PHP with date.timezone if not already set.
+7. Set up a cron schedule for cron.php
+8. You can modify how fast the re-checks happen in cron.php
+6. It's done.
