@@ -1,6 +1,7 @@
 ## Requirements
 * PHP 5 >= 5.5.0
- * with gettext extension
+ * with php_gettext extension
+ * with php_intl if you want translations
  * older PHP will work with https://github.com/ircmaxell/password_compat
 * MySQL
 * Web server
@@ -12,8 +13,9 @@
 2. Set up database with INSTALL.sql
 3. Modify db.php to have your server and user details.
 4. Enable php_gettext if not already enabled.
-5. Set timezone in PHP with date.timezone if not already set.
+5. Optional: Enable php_intl if you want translations. Then change setlocale(LC_ALL, $lang); to LC_MESSAGES in index.i18n.php
+6. Set timezone in PHP with date.timezone if not already set.
 7. Set up a cron schedule for cron.php
 8. You can modify how fast the re-checks happen in cron.php
 9. Verify your SMTP or mail() settings for alerts.
-6. It's done.
+10. It's done.
