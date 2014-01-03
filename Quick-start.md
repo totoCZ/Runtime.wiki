@@ -1,8 +1,9 @@
 ## Requirements
-* PHP 5
-* with gettext extension
+* PHP 5 >= 5.5.0
+ * with gettext extension
+ * older PHP will work with https://github.com/ircmaxell/password_compat
 * MySQL
-* web server
+* Web server
 
 ## Installation on Apache
 1. Have some *AMPP installation ready (I used AMPPS on Windows)
