@@ -15,5 +15,5 @@
 5. Set timezone in PHP with date.timezone if not already set.
 7. Set up a cron schedule for cron.php
 8. You can modify how fast the re-checks happen in cron.php
-9. Verify your SMTP or email settings for alerts.
+9. Verify your SMTP or mail() settings for alerts.
 6. It's done.
